@@ -1,14 +1,13 @@
 <template>
-  <div id="carousel">
+  <div class="carousel">
     <b-carousel
-      id="carousel-1"
       v-model="slide"
       :interval="4000"
       controls
       indicators
       background="#ababab"
-      img-width="650"
-      img-height="350"
+      img-width="1024"
+      img-height="480"
       style="text-shadow: 1px 1px 2px #333"
       @sliding-start="onSlideStart"
       @sliding-end="onSlideEnd"
@@ -43,9 +42,10 @@ export default {
 };
 </script>
 <style>
-#carousel-1 {
-  margin-bottom: 10px;
+.carousel{
+ margin-bottom: 10px;
   margin-left: 10px;
   margin-right: 10px;
 }
+
 </style>

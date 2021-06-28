@@ -2,28 +2,31 @@
   <div>
     <b-card
       id="historia"
-      class="card"
-      border-variant="dark"
-      header="Historia"
-      header-bg-variant="danger"
+      header-border-variant="dark"
+      header-bg-variant="dark"
       header-text-variant="light"
-      align="center"
+      border-variant="dark"
+      bg-variant="default"
+      text-variant="gray"
+      header="~ H I S T O R I A ~"
+      class="text-center"
     >
-      <b-card-text>
+      <b-card-text id="historia2">
         <p>{{ historia1 }}</p>
         <p>{{ historia2 }}</p>
         <p>{{ historia3 }}</p>
       </b-card-text>
     </b-card>
     <div>
-      <b-card-group deck class="estrategia">
+      <b-card-group deck class="tarjetas">
         <b-card
-          overlay
-          :img-src="require('@/assets/obj_emp.jpg')"
-          img-alt="Card Image"
-          text-variant="black"
-          title="Objetivos Empresariales"
-          sub-title="~ Estrategia Empresarial ~"
+          header="ESTRATEGIA EMPRESARIAL"
+          header-text-variant="white"
+          header-tag="header"
+          header-bg-variant="secondary"
+          border-variant="secondary"
+          title="~ Objetivos Empresariales ~"
+          style="max-width: 150rem"
         >
           <b-card-text>
             <ul type="square">
@@ -37,12 +40,13 @@
         </b-card>
 
         <b-card
-          overlay
-          :img-src="require('@/assets/prin_fund.jpg')"
-          img-alt="Card Image"
-          text-variant="black"
-          title="Principios Fundamentales"
-          sub-title="~ Estrategia Empresarial ~"
+          header="ESTRATEGIA EMPRESARIAL"
+          header-text-variant="white"
+          header-tag="header"
+          header-bg-variant="danger"
+          border-variant="danger"
+          title="~ Principios Fundamentales ~"
+          style="max-width: 150rem"
         >
           <b-card-text>
             <ul type="circle">
@@ -56,14 +60,15 @@
       </b-card-group>
     </div>
     <div>
-      <b-card-group deck class="estrategia">
+      <b-card-group deck class="tarjetas">
         <b-card
-          overlay
-          :img-src="require('@/assets/calidad.jpg')"
-          img-alt="Card Image"
-          text-variant="black"
-          title="Política de Calidad"
-          sub-title="~ Estrategia Empresarial ~"
+          header="ESTRATEGIA EMPRESARIAL"
+          header-text-variant="white"
+          header-tag="header"
+          header-bg-variant="danger"
+          border-variant="danger"
+          title="~ Política de Calidad ~"
+          style="max-width: 150rem"
         >
           <b-card-text>
             <p class="overflow-visible">{{ p_calidad }}</p>
@@ -75,20 +80,22 @@
             </ul>
           </b-card-text>
         </b-card>
-
         <b-card
-          class="cardAmb"
-          overlay
-          :img-src="require('@/assets/ambiente.jpg')"
-          img-alt="Card Image"
-          text-variant="black"
-          title="Seguridada & Medio Ambiente"
-          sub-title="~ Estrategia Empresarial ~"
+          header="ESTRATEGIA EMPRESARIAL"
+          header-text-variant="white"
+          header-tag="header"
+          header-bg-variant="dark"
+          border-variant="dark"
+          title="~ Seguridad & Medio Ambiente ~"
+          style="max-width: 150rem"
         >
           <b-card-text>
-            <p>{{ p_SeguridadyMedioAm }}</p>
-            <p><strong>Objetivos Específicos</strong></p>
+            <p>
+              {{ p_SeguridadyMedioAm }}<strong> Objetivos Específicos.</strong>
+            </p>
+
             <ul type="square">
+              <li>{{ objES1 }}</li>
               <li>{{ objES2 }}</li>
               <li>{{ objES3 }}</li>
               <li>{{ objES4 }}</li>
@@ -107,7 +114,7 @@ export default {
       historia1:
         "En el año 1988 se fundó la Industria de Cortes y Dobleces Santafe Ltda, en la ciudad de Bogotá," +
         " dando respuesta a la creciente demanda de servicios de corte y doblez de láminas metálicas para la industria " +
-        "en general. Posteriormente, la empresa cambió de razón social y adoptó el nombre actual de DOBLADORA Y CORTADORA" +
+        "en general. Posteriormente, la empresa cambió de razón social y adoptó el nombre actual de DOBLADORA & CORTADORA" +
         " SANTAFE SAS.",
       historia2:
         " Desde su inicio la empresa se ha dedicado a prestar servicio de corte, doblez, rolado, punzonado y " +
@@ -129,7 +136,7 @@ export default {
       pcp3: "Realizamos operaciones productivas sin correr riesgos y protegiendo nuestra integridad física.",
       pcp4: "Mantenemos organizada y limpia la empresa para facilitar nuestra labor.",
       p_calidad:
-        "Dobladora y cortadora santafe S.A.S, empresa dedicada a la prestacion de servicios y venta de productos de ferreteria," +
+        "Dobladora y Cortadora Santafe S.A.S, empresa dedicada a la prestacion de servicios y venta de productos de ferreteria," +
         " adquiere el compromiso de satisfacer los requisitos del cliente y mejorar continuamente la eficacia de su sistema de gestion" +
         " de la calidad.",
       objC1: "Satisfacer los requisitos del cliente.",
@@ -137,10 +144,10 @@ export default {
         "Certificar el sistema de gestion de calidad bajo la norma ISO-9001.",
       objC3: "Mejorar la competencia del personal.",
       p_SeguridadyMedioAm:
-        "Dobladora y Cortadora Santafé S.A.S acepta su responsabilidad por la protección integral de sus funcionarios," +
-        " clientes y medio ambiente.",
+        "Dobladora y Cortadora Santafe S.A.S acepta su responsabilidad por la protección integral de sus funcionarios," +
+        " clientes y medio ambiente.Gestionará los recursos necesarios para cumplir con los siguientes",
       objES1: "Reducir los riesgos laborales.",
-      objES2: "Prevenir la aparición de Enfermedades Profesionales.",
+      objES2: "Prevenir la aparición de enfermedades Profesionales.",
       objES3:
         "Realizar actividades de prevención en salud ocupacional, seguridad industrial y medio ambiente.",
       objES4:
@@ -160,21 +167,13 @@ export default {
   margin-bottom: 10px;
   margin-top: 10px;
 }
-.estrategia2 {
+p {
+  font-size: 14px;
+}
+.tarjetas {
   margin-left: 20px;
   margin-right: 20px;
-  margin-bottom: 10px;
   margin-top: 10px;
-}
-
-.card p {
-  font-size: 13px;
-}
-
-.estrategia {
-  margin-left: 20px;
-  margin-right: 20px;
   margin-bottom: 10px;
-  margin-top: 10px;
 }
 </style>

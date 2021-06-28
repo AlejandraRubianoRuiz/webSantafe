@@ -5,7 +5,7 @@
         <b-row no-gutters>
           <b-col md="6">
             <b-card-img
-              src="https://images.ssstatic.com/maquina-cizalla-hidraulica-corte-de-hoja-metal-4x3200-mm-5452720z1-074552138.JPEG"
+              :src="require('../assets/CORTADORA.png')"
               alt="Image"
               class="rounded-0"
             ></b-card-img>
@@ -26,7 +26,7 @@
         <b-row no-gutters>
           <b-col md="6">
             <b-card-img
-              src="https://images.ssstatic.com/maquina-dobladora-de-metal-100tonx10-cizalla-y-plegadora-hidraulica-segunda-mano-15689380z1-07212767.jpg"
+              :src="require('../assets/dobladora.jpg')"
               alt="Image"
               class="rounded-0"
             ></b-card-img>
@@ -49,7 +49,7 @@
         <b-row no-gutters>
           <b-col md="6">
             <b-card-img
-              src="https://www.fabricantes-maquinaria-industrial.es/wp-content/uploads/2016/09/corte-por-plasma-como-funciona-y-cuales-son-sus-aplicaciones-1024x1024.jpg"
+              :src="require('../assets/plasma.jpg')"
               alt="Image"
               class="rounded-0"
             ></b-card-img>
@@ -70,8 +70,8 @@
         <b-row no-gutters>
           <b-col md="6">
             <b-card-img
-              src="https://tecnologiasensoldadura.com.mx/wp-content/uploads/2019/06/1-tortuga-de-oxicorte-hk12-1000x1000.jpg"
-              alt="Image"
+              :src="require('../assets/oxicorte.jpg')"
+               alt="Image"
               class="rounded-0"
             ></b-card-img>
           </b-col>
@@ -93,7 +93,7 @@
         <b-row no-gutters>
           <b-col md="6">
             <b-card-img
-              src="https://www.fabricantes-maquinaria-industrial.es/wp-content/uploads/2016/07/soldadora-mig-mag-como-funcionan-1024x1024.jpg"
+              :src="require('../assets/soldadura.jpg')"
               alt="Image"
               class="rounded-0"
             ></b-card-img>
@@ -119,8 +119,8 @@
       <b-card no-body class="overflow-hidden" style="max-width: 540px">
         <b-row no-gutters>
           <b-col md="6">
-            <b-card-img
-              src="https://img.directindustry.es/images_di/photo-g/14095-11435250.jpg"
+            <b-card-img 
+              :src="require('../assets/roladora.jpg')"
               alt="Image"
               class="rounded-0"
             ></b-card-img>
@@ -143,7 +143,7 @@
         <b-row no-gutters>
           <b-col md="6">
             <b-card-img
-              src="https://lh3.googleusercontent.com/proxy/g4bRnXda3uSF8d0pE4PURDGkXa8LOwAkGFmn-GtifYc0SvKlLBuqk5JDZTLO2Vw8oZdF4KoWVKIIvRfqo95q8I3QiBN3RXzxk6pEHVEx0P9GMO1-BdbHgtdYJtipXujQLuVZNNG7n1nnf5QtKVNm0EN_YIpl"
+              :src="require('../assets/punzonadora.jpg')"
               alt="Image"
               class="rounded-0"
             ></b-card-img>
@@ -164,7 +164,7 @@
         <b-row no-gutters>
           <b-col md="6">
             <b-card-img
-              src="https://www.metalmecanica.com/documenta/imagenes/7095418/1-herramienta-durante-el-torneado-en-duro-g.jpg"
+              :src="require('../assets/torno.jpg')"
               alt="Image"
               class="rounded-0"
             ></b-card-img>
