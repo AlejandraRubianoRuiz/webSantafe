@@ -29,6 +29,7 @@ const routes = [
     name: 'Contacto',
     component: () => import('@/views/Contacto.vue')
   }
+    
   
 ];
 
