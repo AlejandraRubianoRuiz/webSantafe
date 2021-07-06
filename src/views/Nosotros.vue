@@ -23,8 +23,8 @@
           header="ESTRATEGIA EMPRESARIAL"
           header-text-variant="white"
           header-tag="header"
-          header-bg-variant="secondary"
-          border-variant="secondary"
+          header-bg-variant="dark"
+          border-variant="dark"
           title="~ Objetivos Empresariales ~"
           style="max-width: 150rem"
         >

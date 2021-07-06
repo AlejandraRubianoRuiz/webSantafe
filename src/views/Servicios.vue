@@ -70,7 +70,7 @@
         <b-row no-gutters>
           <b-col md="6">
             <b-card-img
-              :src="require('../assets/oxicorte.jpg')"
+              :src="require('../assets/prueba4.jpg')"
                alt="Image"
               class="rounded-0"
             ></b-card-img>
@@ -93,7 +93,7 @@
         <b-row no-gutters>
           <b-col md="6">
             <b-card-img
-              :src="require('../assets/soldadura.jpg')"
+              :src="require('../assets/prueba5.jpg')"
               alt="Image"
               class="rounded-0"
             ></b-card-img>
@@ -120,7 +120,7 @@
         <b-row no-gutters>
           <b-col md="6">
             <b-card-img 
-              :src="require('../assets/roladora.jpg')"
+              :src="require('../assets/prueba3.jpg')"
               alt="Image"
               class="rounded-0"
             ></b-card-img>
@@ -143,7 +143,7 @@
         <b-row no-gutters>
           <b-col md="6">
             <b-card-img
-              :src="require('../assets/punzonadora.jpg')"
+              :src="require('../assets/prueba2.jpg')"
               alt="Image"
               class="rounded-0"
             ></b-card-img>
@@ -164,7 +164,7 @@
         <b-row no-gutters>
           <b-col md="6">
             <b-card-img
-              :src="require('../assets/torno.jpg')"
+              :src="require('../assets/prueba1.jpg')"
               alt="Image"
               class="rounded-0"
             ></b-card-img>

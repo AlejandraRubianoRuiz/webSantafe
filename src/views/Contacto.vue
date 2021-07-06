@@ -1,12 +1,11 @@
 <template>
   <div class="formulario">
-    <hr />
-    <h5>
+    <h4>
       <strong> <p>C O N T A C T E N O S</p></strong>
-    </h5>
-    <hr />
+    </h4>
+   <hr color="#A6323B" />
     <p>{{ intro }}</p>
-    <hr />
+    <hr width="70%" color="#A6323B" />
     <form @submit="sendEmail" v-if="show">
       <b-form-group
         id="input-group-1"
@@ -81,7 +80,7 @@
           required
         ></b-form-textarea>
       </b-form-group>
-      <h6>~ Nosotros no compartiremos esta información con nadie mas. ~</h6>
+      <h6><i>~ Nosotros no compartiremos esta información con nadie mas. ~</i></h6>
       <table>
         <tr>
           <td>
@@ -144,6 +143,9 @@ export default {
 };
 </script>
 <style>
+.form-input :hover{
+background: blueviolet;
+}
 .form-group {
   text-align: left;
 }
