@@ -1,7 +1,7 @@
 <template>
   <div>
     <b-card-group deck class="servicios">
-      <b-card no-body class="overflow-hidden" style="max-width: 540px">
+      <b-card no-body id="card1" class="overflow-hidden" style="max-width: 540px">
         <b-row no-gutters>
           <b-col md="6">
             <b-card-img
@@ -16,13 +16,13 @@
                 El corte por Cizalla es un proceso mecánico de corte recto de chapa metálica
                 que se caracteriza por emplear dos cuchillas que se deslizan entre sí. 
                 Se basa en un aplastamiento, seguido por un corte parcial por penetración
-                en la superficie de la pieza
+                en la superficie de la pieza.
               </b-card-text>
             </b-card-body>
           </b-col>
         </b-row>
       </b-card>
-      <b-card no-body class="overflow-hidden" style="max-width: 540px">
+      <b-card no-body id="card1" class="overflow-hidden" style="max-width: 540px">
         <b-row no-gutters>
           <b-col md="6">
             <b-card-img
@@ -45,7 +45,7 @@
       </b-card>
     </b-card-group>
     <b-card-group deck class="servicios">
-      <b-card no-body class="overflow-hidden" style="max-width: 540px">
+      <b-card no-body id="card2" class="overflow-hidden" style="max-width: 540px">
         <b-row no-gutters>
           <b-col md="6">
             <b-card-img
@@ -66,7 +66,7 @@
           </b-col>
         </b-row>
       </b-card>
-      <b-card no-body class="overflow-hidden" style="max-width: 540px">
+      <b-card no-body id="card2" class="overflow-hidden" style="max-width: 540px">
         <b-row no-gutters>
           <b-col md="6">
             <b-card-img
@@ -89,7 +89,7 @@
       </b-card>
     </b-card-group>
     <b-card-group deck class="servicios">
-      <b-card no-body class="overflow-hidden" style="max-width: 540px">
+      <b-card no-body id="card1" class="overflow-hidden" style="max-width: 540px">
         <b-row no-gutters>
           <b-col md="6">
             <b-card-img
@@ -116,7 +116,7 @@
           </b-col>
         </b-row>
       </b-card>
-      <b-card no-body class="overflow-hidden" style="max-width: 540px">
+      <b-card no-body id="card1" class="overflow-hidden" style="max-width: 540px">
         <b-row no-gutters>
           <b-col md="6">
             <b-card-img 
@@ -139,7 +139,7 @@
       </b-card>
     </b-card-group>
     <b-card-group deck class="servicios">
-      <b-card no-body class="overflow-hidden" style="max-width: 540px">
+      <b-card no-body id="card2" class="overflow-hidden" style="max-width: 540px">
         <b-row no-gutters>
           <b-col md="6">
             <b-card-img
@@ -154,13 +154,13 @@
                 El punzonado es una operación mecánica que consiste en perforar
                 (corte cerrado) una lámina metálica por medio de un corte o 
                 deformación sin arranque de viruta.Es un proceso en frío de corte de lámina y placa 
-                mediante un punzón y matriz. 
+                mediante un punzón ó matriz. 
               </b-card-text>
             </b-card-body>
           </b-col>
         </b-row>
       </b-card>
-      <b-card no-body class="overflow-hidden" style="max-width: 540px">
+      <b-card no-body id="card2" class="overflow-hidden" style="max-width: 540px">
         <b-row no-gutters>
           <b-col md="6">
             <b-card-img
@@ -196,5 +196,11 @@ export default {
   margin-top: 30px;
   margin-left: 70px;
   margin-right: 70px;
+}
+#card1{
+  border: solid 1.5px #A6323B;
+}
+#card2{
+ border: solid 1.5px #545456;
 }
 </style>

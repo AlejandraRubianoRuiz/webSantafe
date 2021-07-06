@@ -6,7 +6,7 @@
         class="mapa"
         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d599.7669139570751!2d-74.13685142375414!3d4.613778856517812!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9eba1b73a7f7%3A0x18b5d13c42158ed!2sDobladora%20y%20Cortadora%20Santafe%20SAS!5e0!3m2!1ses!2sco!4v1624973612193!5m2!1ses!2sco"
         width="auto"
-        height="276"
+        height="280"
         style="border: 3"
         allowfullscreen=""
         loading="lazy"
@@ -16,7 +16,7 @@
           <b-card-text>
             <p>Cra 69B #31-25 Sur  -  Barrio Carvajal. <br />Bogotá, Colombia.</p>
             <hr color="#A6323B"/>
-            <h6><strong>Encuentrenos en:</strong></h6><br>
+            <h6><strong>Encuentrenos en:</strong></h6>
             <p>
               <b-icon icon="facebook" scale="1" variant="danger"></b-icon>
               Facebook
@@ -51,7 +51,7 @@
             <p>{{ entresemana }}</p>
             <p>{{ findes }}</p>
             <p>{{ findes1 }}</p>
-            <hr />
+            <hr width="100%" color="#A6323B" />
             <p>{{servicios}}
             </p>
           </b-card-text>

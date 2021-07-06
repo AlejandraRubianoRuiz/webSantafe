@@ -4,7 +4,7 @@
     <div>
       <b-card-group deck id="cardGroup">
         <b-card
-        class="card1"
+        id="card01"
           :img-src="require('@/assets/empresa.jpg')"
           img-height="180px"
           img-width="auto"
@@ -20,7 +20,7 @@
 
         <b-card
           :img-src="require('@/assets/servicios.jpg')"
-          class="card2"
+          id="card02"
           img-height="180px"
           img-width="auto"
           img-alt="Image"
@@ -38,7 +38,7 @@
 
         <b-card
           :img-src="require('@/assets/estrategia.jpg')"
-          class="card1"
+          id="card01"
           img-alt="Image"
           img-height="180px"
           img-width="auto"
@@ -103,10 +103,10 @@ export default {
   margin-right: 10px;
   font-size: 13px;
 }
-.card1{
+#card01{
   border: solid 1.5px #545456;
 }
-.card2{
+#card02{
   border: solid 1.5px #A6323B ;
 }
 #cardGroup a {

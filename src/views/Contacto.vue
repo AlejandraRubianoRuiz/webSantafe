@@ -3,7 +3,7 @@
     <h4>
       <strong> <p>C O N T A C T E N O S</p></strong>
     </h4>
-   <hr color="#A6323B" />
+    <hr color="#A6323B" />
     <p>{{ intro }}</p>
     <hr width="70%" color="#A6323B" />
     <form @submit="sendEmail" v-if="show">
@@ -80,19 +80,13 @@
           required
         ></b-form-textarea>
       </b-form-group>
-      <h6><i>~ Nosotros no compartiremos esta información con nadie mas. ~</i></h6>
-      <table>
-        <tr>
-          <td>
-            <b-button type="reset" variant="secondary"
-              >Reestablecer
-            </b-button>
-          </td>
-          <td>
-            <b-button type="submit" variant="danger">Enviar</b-button>
-          </td>
-        </tr>
-      </table>
+      <h6>
+        <i>~ Nosotros no compartiremos esta información con nadie mas. ~</i>
+      </h6>
+
+      <h6>
+        <b-button type="reset" variant="secondary">Reestablecer </b-button> <b-button type="submit" variant="danger">Enviar</b-button>
+      </h6>
     </form>
   </div>
 </template>
@@ -143,8 +137,8 @@ export default {
 };
 </script>
 <style>
-.form-input :hover{
-background: blueviolet;
+.form-input :hover {
+  background: blueviolet;
 }
 .form-group {
   text-align: left;

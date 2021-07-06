@@ -7,19 +7,20 @@
       header-text-variant="light"
       border-variant="dark"
       bg-variant="default"
-      text-variant="gray"
+      text-variant="dark"
       header="~ H I S T O R I A ~"
       class="text-center"
     >
       <b-card-text id="historia2">
-        <p>{{ historia1 }}</p>
-        <p>{{ historia2 }}</p>
-        <p>{{ historia3 }}</p>
+        <p id="phist">{{ historia1 }}</p>
+        <p id="phist">{{ historia2 }}</p>
+        <p id="phist">{{ historia3 }}</p>
       </b-card-text>
     </b-card>
     <div>
       <b-card-group deck class="tarjetas">
         <b-card
+          class="card"
           header="ESTRATEGIA EMPRESARIAL"
           header-text-variant="white"
           header-tag="header"
@@ -40,6 +41,7 @@
         </b-card>
 
         <b-card
+        class="card"
           header="ESTRATEGIA EMPRESARIAL"
           header-text-variant="white"
           header-tag="header"
@@ -62,6 +64,7 @@
     <div>
       <b-card-group deck class="tarjetas">
         <b-card
+        class="card"
           header="ESTRATEGIA EMPRESARIAL"
           header-text-variant="white"
           header-tag="header"
@@ -81,6 +84,7 @@
           </b-card-text>
         </b-card>
         <b-card
+        class="card"
           header="ESTRATEGIA EMPRESARIAL"
           header-text-variant="white"
           header-tag="header"
@@ -159,7 +163,7 @@ export default {
 </script>
 <style>
 #historia {
-  border: solid white 1px;
+  border: solid 1.8px;
   font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
   font-size: 20px;
   margin-left: 20px;
@@ -170,10 +174,16 @@ export default {
 p {
   font-size: 14px;
 }
+#phist{
+  font-size: 15px;
+}
 .tarjetas {
-  margin-left: 20px;
-  margin-right: 20px;
+  margin-left: 23px;
+  margin-right: 23px;
   margin-top: 10px;
   margin-bottom: 10px;
+}
+.card{
+  border: solid 1.5px;
 }
 </style>
