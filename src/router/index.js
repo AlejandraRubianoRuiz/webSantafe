@@ -28,6 +28,11 @@ const routes = [
     path: '/Contacto',                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
     name: 'Contacto',
     component: () => import('@/views/Contacto.vue')
+  },
+  {
+    path: '/Lam_Product',                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+    name: 'Lam_Product',
+    component: () => import('@/views/Lam_Product.vue')
   }
     
   
