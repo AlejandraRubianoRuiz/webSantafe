@@ -1,13 +1,15 @@
 <template>
   <div>
+    <p>Si desea conocer el costo de nuestros servicios y/o productos, por favor seleccione alguna de lineas que manejamos: <i>Láminas o Chapas Metálicas, Perfiles o Tubos. </i></p>
     <hr width="80%" color="#A6323B" />
     <b-container fluid class="p-4 bg-ligth">
       <b-row>
         <b-col>
-          <h4>~ L Á M I N A S ~</h4>
+          <strong><h4> L Á M I N A S </h4></strong>
           <hr width="60%" color="#A6323B" />
           <router-link to="/lam_familias">
             <b-img
+              id="lam"
               thumbnail
               fluid
               :src="require('../assets/lam.jpg')"
@@ -19,7 +21,7 @@
           <hr width="60%" color="#A6323B" />
         </b-col>
         <b-col>
-          <h4>~ P E R F I L E S ~</h4>
+          <strong><h4> P E R F I L E S </h4></strong>
           <hr width="60%" color="#A6323B" />
           <router-link to="/perf_familias">
           <b-img
@@ -34,7 +36,7 @@
           <hr width="60%" color="#A6323B" />
         </b-col>
         <b-col>
-          <h4>~ T U B O S ~</h4>
+          <strong><h4> T U B O S </h4></strong>
           <hr width="60%" color="#A6323B" />
           <router-link to="/tub_familias" >
           <b-img
@@ -58,4 +60,7 @@ export default {};
 </script>
 
 <style>
+#lam{
+  border: solid #A4A6A9 2px;
+}
 </style>

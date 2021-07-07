@@ -1,8 +1,7 @@
 <template>
   <div class="formulario">
     <h4>
-      <strong> <p>C O N T A C T E N O S</p></strong>
-    </h4>
+      <strong> <p>C O N T A C T E N O S</p></strong></h4>
     <hr color="#A6323B" />
     <p>{{ intro }}</p>
     <hr width="70%" color="#A6323B" />
