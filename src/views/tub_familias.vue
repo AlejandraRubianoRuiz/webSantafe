@@ -1,6 +1,6 @@
 <template>
     <div>
-        <h5>Vista productos de laminas Lisas jejejejejjej</h5>
+        <h5>Vista formas de tubos  jejejejejjej</h5>
     </div>
 </template>
 <script>

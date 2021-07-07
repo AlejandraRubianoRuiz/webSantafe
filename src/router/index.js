@@ -30,9 +30,19 @@ const routes = [
     component: () => import('@/views/Contacto.vue')
   },
   {
-    path: '/Lam_Product',                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
-    name: 'Lam_Product',
-    component: () => import('@/views/Lam_Product.vue')
+    path: '/lam_familias',                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+    name: 'lam_familias',
+    component: () => import('@/views/lam_familias.vue')
+  },
+  {
+    path: '/perf_familias',                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+    name: 'perf_familias',
+    component: () => import('@/views/perf_familias.vue')
+  },
+  {
+    path: '/tub_familias',                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+    name: 'tub_familias',
+    component: () => import('@/views/tub_familias.vue')
   }
     
   
