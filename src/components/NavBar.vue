@@ -16,9 +16,6 @@
             </b-nav-item
           >
           <b-nav-item
-            ><router-link to="/Nosotros">Nosotros </router-link>|</b-nav-item
-          >
-          <b-nav-item
             ><router-link to="/Servicios">Servicios </router-link>|</b-nav-item
           >
           <b-nav-item>

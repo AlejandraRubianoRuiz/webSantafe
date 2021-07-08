@@ -10,11 +10,6 @@ const routes = [
     component: () => import('@/views/Principal.vue')
   },
   {
-    path: '/Nosotros',                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
-    name: 'Nosotros',
-    component: () => import('@/views/Nosotros.vue')
-  },
-  {
     path: '/Servicios',                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
     name: 'Servicios',
     component: () => import('@/views/Servicios.vue')

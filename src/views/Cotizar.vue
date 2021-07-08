@@ -1,7 +1,7 @@
 <template>
   <div>
+    <p></p>
     <p>Si desea conocer el costo de nuestros servicios y/o productos, por favor seleccione alguna de lineas que manejamos: <i>Láminas o Chapas Metálicas, Perfiles o Tubos. </i></p>
-    <hr width="80%" color="#A6323B" />
     <b-container fluid class="p-4 bg-ligth">
       <b-row>
         <b-col>
@@ -25,6 +25,7 @@
           <hr width="60%" color="#A6323B" />
           <router-link to="/perf_familias">
           <b-img
+          id="lam"
             thumbnail
             fluid
             :src="require('../assets/perf.jpg')"
@@ -40,6 +41,7 @@
           <hr width="60%" color="#A6323B" />
           <router-link to="/tub_familias" >
           <b-img
+          id="lam"
             thumbnail
             fluid
             :src="require('../assets/tub.jpg')"
