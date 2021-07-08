@@ -1,29 +1,28 @@
 <template>
-  <div class="carousel">
+  <div id="carousel">
     <b-carousel
+    img-width="900"
       v-model="slide"
       :interval="4000"
       controls
       indicators
       background="#ababab"
-      img-width="1024"
-      img-height="480"
       style="text-shadow: 1px 1px 2px #333"
       @sliding-start="onSlideStart"
       @sliding-end="onSlideEnd"
     >
       <!-- Slides with image only -->
-      <b-carousel-slide :img-src="require('@/assets/Slider01.jpg')">
+      <b-carousel-slide :img-src="require('@/assets/Slider01.jpg')" fluid> 
       </b-carousel-slide>
-      <b-carousel-slide :img-src="require('@/assets/Slider02.jpg')">
+      <b-carousel-slide :img-src="require('@/assets/Slider02.jpg')" fluid>
       </b-carousel-slide>
-      <b-carousel-slide :img-src="require('@/assets/Slider03.jpg')">
+      <b-carousel-slide :img-src="require('@/assets/Slider03.jpg')" fluid>
       </b-carousel-slide>
-      <b-carousel-slide :img-src="require('@/assets/Slider04.jpg')">
+      <b-carousel-slide :img-src="require('@/assets/Slider04.jpg')" fluid>
       </b-carousel-slide>
-      <b-carousel-slide :img-src="require('@/assets/Slider05.jpg')">
+      <b-carousel-slide :img-src="require('@/assets/Slider05.jpg')" fluid>
       </b-carousel-slide>
-      <b-carousel-slide :img-src="require('@/assets/Slider06.jpg')">
+      <b-carousel-slide :img-src="require('@/assets/Slider06.jpg')" fluid>
       </b-carousel-slide>
       <b-carousel-slide
         caption="Servicio de Punzonado"
@@ -42,10 +41,13 @@ export default {
 };
 </script>
 <style>
-.carousel{
- margin-bottom: 10px;
-  margin-left: 10px;
-  margin-right: 10px;
-}
+#carousel {
+  border: solid blueviolet 3px; 
+  height: auto;
+  width: 80%;
+  margin-bottom: 10px;
+  margin-left: auto;
+  margin-right: auto;
+  }
 
 </style>

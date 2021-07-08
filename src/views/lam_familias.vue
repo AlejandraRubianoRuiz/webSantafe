@@ -1,7 +1,7 @@
 <template>
-    <div>
-        <h5>Vista formas de laminas Lisas jejejejejjej</h5>
-    </div>
+   <div>
+       
+   </div>
 </template>
 <script>
 export default {
