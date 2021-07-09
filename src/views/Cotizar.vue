@@ -5,7 +5,7 @@
     <b-container fluid class="p-4 bg-ligth">
       <b-row>
         <b-col>
-          <strong><h4> L Á M I N A S </h4></strong>
+          <strong><h4>~ L Á M I N A S ~</h4></strong>
           <hr width="60%" color="#A6323B" />
           <router-link to="/lam_familias">
             <b-img
@@ -21,7 +21,7 @@
           <hr width="60%" color="#A6323B" />
         </b-col>
         <b-col>
-          <strong><h4> P E R F I L E S </h4></strong>
+          <strong><h4>~ P E R F I L E S ~</h4></strong>
           <hr width="60%" color="#A6323B" />
           <router-link to="/perf_familias">
           <b-img
@@ -37,7 +37,7 @@
           <hr width="60%" color="#A6323B" />
         </b-col>
         <b-col>
-          <strong><h4> T U B O S </h4></strong>
+          <strong><h4>~ T U B O S ~</h4></strong>
           <hr width="60%" color="#A6323B" />
           <router-link to="/tub_familias" >
           <b-img
