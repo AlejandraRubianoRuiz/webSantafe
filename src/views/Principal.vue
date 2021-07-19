@@ -84,10 +84,6 @@
             quaerat temporibus deleniti numquam unde voluptatem eos, animi optio
             nostrum ea voluptas nulla harum a saepe repellat dolorem.
             <br />
-            <hr color="#A6323B" />
-            <b-button variant="danger" class="btn"
-              ><router-link to="/Nosotros">Nosotros</router-link></b-button
-            >
           </b-card-text>
         </b-card>
       </b-card-group>
