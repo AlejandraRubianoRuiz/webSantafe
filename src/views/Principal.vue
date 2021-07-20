@@ -128,6 +128,7 @@ export default {
       frase:"más de 20 años de experiencia",
       resumen3:
         "Tenemos objetivos claros y alcanzables el tiempo tales como: generar crecimiento, asegurar la conformidad del producto, ampliar la gama de servicios y cumplir los requisitos acordados con el cliente; para cumplir con estos objetivos seguimos los siguientes Principios Fundamentales: ",
+      estrategia:"Dobladora & Cortadora SantaFe desarrolla uevas herramentales y procesos con el fin de gestionar nuevos clientes en diferentes sectores, además, implementa un sistema de gestión de calidad bajo la norma ISO-9001",
     };
   },
 };
