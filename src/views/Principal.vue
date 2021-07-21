@@ -76,13 +76,8 @@
         >
           <b-card-text>
             <strong id="sub_Title"><p>Estrategia Empresarial</p></strong>
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit,
-            commodi molestias. Repudiandae impedit voluptatibus est, similique,
-            consequatur illum odio, voluptatem quidem sequi neque cupiditate ad
-            beatae nihil itaque nisi enim. Lorem ipsum dolor sit amet
-            consectetur adipisicing elit. Corporis labore officia quibusdam
-            quaerat temporibus deleniti numquam unde voluptatem eos, animi optio
-            nostrum ea voluptas nulla harum a saepe repellat dolorem.
+           <p>{{estrategia1}}</p>
+           <p>{{estrategia2}}</p>
             <br />
           </b-card-text>
         </b-card>
@@ -128,7 +123,9 @@ export default {
       frase:"más de 20 años de experiencia",
       resumen3:
         "Tenemos objetivos claros y alcanzables el tiempo tales como: generar crecimiento, asegurar la conformidad del producto, ampliar la gama de servicios y cumplir los requisitos acordados con el cliente; para cumplir con estos objetivos seguimos los siguientes Principios Fundamentales: ",
-      estrategia:"Dobladora & Cortadora SantaFe desarrolla uevas herramentales y procesos con el fin de gestionar nuevos clientes en diferentes sectores, además, implementa un sistema de gestión de calidad bajo la norma ISO-9001",
+      estrategia1:"Dobladora & Cortadora SantaFe desarrolla nuevos herramentales y procesos con el fin de gestionar nuevos clientes en diferentes sectores, además, implementa un sistema de gestión de calidad bajo la norma ISO-9001 con el objetivo de satisfacer los requisitos del cliente y mejorar la competencia del personal. ",
+      estrategia2:"En relación a la política de salud ocupacional, seguridad insutrial y medio ambiente, la compañia acepta su responsabilidad  por la protección integral de sus funcionarios, clientes y medio ambiente.Siendo asi, gestionará sus recursos para controlar los factores de riesgo ocupacional, prevenir accidentes de trabaos, evitar"+
+      " enfermedades ocupacionales, proteger al medio ambiente y cumplir con la normatividad legal vigente.",
     };
   },
 };
