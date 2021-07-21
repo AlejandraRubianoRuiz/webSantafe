@@ -194,13 +194,17 @@ export default {
 .servicios {
   font-size: 13px;
   margin-top: 30px;
-  margin-left: 70px;
-  margin-right: 70px;
+  margin-left: auto;
+  margin-right: auto;
 }
 #card1{
-  border: solid 1.5px #A6323B;
+  margin-left: auto;
+  margin-right: auto;
+  border: solid 2px #A6323B;
 }
 #card2{
- border: solid 1.5px #545456;
+  margin-left: auto;
+  margin-right: auto;
+ border: solid 2px #545456;
 }
 </style>

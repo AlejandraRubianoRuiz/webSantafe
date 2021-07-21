@@ -93,7 +93,7 @@ export default {
   height: 280px;
   width: auto;
   font-size: 13px;
-  border: solid 2px #BFBAB4;
+  border: solid 3px #BFBAB4;
 }
 .footer {
   margin-top: 3px;
@@ -105,7 +105,7 @@ export default {
   margin-left: 6px;
   margin-right: 8px;
   float: left;
-  border: solid 1.5px #A6323B;
+  border: solid 2px #A6323B;
   border-radius: 4px;
 }
 </style>
