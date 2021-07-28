@@ -19,11 +19,12 @@
             <h6><strong>Encuentrenos en:</strong></h6>
             <p>
               <b-icon icon="facebook" scale="1" variant="danger"></b-icon>
-              Facebook
+              <a id="links" href=""> Facebook</a>
+           
             </p>
             <p>
               <b-icon icon="instagram" scale="1" variant="danger"></b-icon>
-              Instagram
+              <a id="links" href="https://www.instagram.com/dyc_santafe_sas/"> Instagram</a>
             </p>
             <p>
               <b-icon icon="chat-quote-fill" scale="1" variant="danger"></b-icon>
@@ -81,6 +82,13 @@ export default {
 };
 </script>
 <style>
+#links{
+  color:black;
+  text-decoration-color: #A6323B;
+}
+a{
+  text-decoration: none;
+}
 .copyright{
   font-size: 12px;
 }
