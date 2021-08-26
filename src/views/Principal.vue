@@ -117,7 +117,7 @@ export default {
       pcp3: "Realizamos operaciones productivas sin correr riesgos y protegiendo nuestra integridad física.",
       pcp4: "Mantenemos organizada y limpia la empresa para facilitar nuestra labor.",
       resumen1:
-        "Dobladora y Cortadora SantaFe surge a mediados de 1998 con el fin de dar respuesta a la creciente demanda de servicios de corte y doblez de láminas metálicas para la industria en general. Siendo así, prestamos servicios de corte, doblez, punzonado, oxicorte, corte con plasma y rolado sobre laminas metálicas de diferente tipo y espesor. ",
+        "Dobladora y Cortadora SantaFe surge a mediados de 1998 con el fin de dar respuesta a la creciente demanda de servicios de corte y doblez de láminas metálicas para la industria en general. Siendo así, prestamos servicios de corte, doblez, punzonado, soldadura, oxicorte, corte con plasma y rolado sobre laminas metálicas de diferente tipo y espesor. ",
       resumen2:
         "Nuestra planta de producción está ubicada en la zona sur-occidental en la ciudad de Bogotá junto con nuestras oficinas administrativas; hoy en día contamos con una estructura organizacional de 10 personas y ",
       frase:"más de 20 años de experiencia",

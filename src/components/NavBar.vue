@@ -44,9 +44,9 @@ export default {};
   margin-bottom: 10px;
   font-size: 17px;
   font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
-  border: solid 1.5px gray;
+  border: solid 1.5px black;
   border-radius: 8px;
-  background-color: #b1afae;
+  background-color: #A4A6A9;
 }
 
 #menu a {

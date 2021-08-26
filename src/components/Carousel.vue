@@ -42,7 +42,7 @@ export default {
 </script>
 <style>
 #carousel {
-  border: solid #7F807A 3px; 
+  border: solid #A6323B 3px; 
   border-radius: 5px;
   height: auto;
   width: 80%;

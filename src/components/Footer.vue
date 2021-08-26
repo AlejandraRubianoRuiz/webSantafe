@@ -19,12 +19,12 @@
             <h6><strong>Encuentrenos en:</strong></h6>
             <p>
               <b-icon icon="facebook" scale="1" variant="danger"></b-icon>
-              <a id="links" href=""> Facebook</a>
+              <a id="links" target= "_blank" href="https://www.facebook.com/profile.php?id=100069716978736"> Facebook</a>
            
             </p>
             <p>
               <b-icon icon="instagram" scale="1" variant="danger"></b-icon>
-              <a id="links" href="https://www.instagram.com/dyc_santafe_sas/"> Instagram</a>
+              <a id="links" target= "_blank" href="https://www.instagram.com/dyc_santafe_sas/"> Instagram</a>
             </p>
             <p>
               <b-icon icon="chat-quote-fill" scale="1" variant="danger"></b-icon>
