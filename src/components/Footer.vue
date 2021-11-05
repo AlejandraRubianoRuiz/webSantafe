@@ -14,22 +14,21 @@
       <b-card-group columns class="cards">
         <b-card class="ubi">
           <b-card-text>
-            <p>Cra 69B #31-25 Sur  -  Barrio Carvajal. <br />Bogotá, Colombia.</p>
+            <p> <strong> Cra 69B #31-25 Sur  -  Barrio Carvajal. <br />Bogotá, Colombia. </strong></p>
             <hr color="#A6323B"/>
             <h6><strong>Encuentrenos en:</strong></h6>
-            <p>
+            <h6>
               <b-icon icon="facebook" scale="1" variant="danger"></b-icon>
               <a id="links" target= "_blank" href="https://www.facebook.com/profile.php?id=100069716978736"> Facebook</a>
-           
-            </p>
-            <p>
+            </h6>
+            <h6>
               <b-icon icon="instagram" scale="1" variant="danger"></b-icon>
               <a id="links" target= "_blank" href="https://www.instagram.com/dyc_santafe_sas/"> Instagram</a>
-            </p>
-            <p>
+            </h6>
+            <h6>
               <b-icon icon="chat-quote-fill" scale="1" variant="danger"></b-icon>
               Whatsapp
-            </p>
+            </h6>
           </b-card-text>
         </b-card>
 

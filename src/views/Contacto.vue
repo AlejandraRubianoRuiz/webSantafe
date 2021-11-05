@@ -38,7 +38,7 @@
 
       <b-form-group
         id="input-group-3"
-        label="Dirección de correo electrónico:"
+        label="Email:"
         label-for="input-3"
       >
         <b-form-input
@@ -46,7 +46,7 @@
           type="email"
           name="email"
           v-model="email"
-          placeholder="Ingrese la dirección de correo electrónico de contacto."
+          placeholder="Ingrese el correo electrónico de la persona de contacto."
           required
         ></b-form-input>
       </b-form-group>
