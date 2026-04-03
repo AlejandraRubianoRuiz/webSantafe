@@ -1,34 +1,19 @@
 <template>
   <div id="carousel">
-    <b-carousel
-    img-width="900"
-      v-model="slide"
-      :interval="4000"
-      controls
-      indicators
-      background="#ababab"
-      style="text-shadow: 1px 1px 2px #333"
-      @sliding-start="onSlideStart"
-      @sliding-end="onSlideEnd"
-    >
+    <b-carousel img-width="auto" v-model="slide" :interval="4000" controls indicators background="#ababab"
+      style="text-shadow: 1px 1px 2px #333" @sliding-start="onSlideStart" @sliding-end="onSlideEnd">
       <!-- Slides with image only -->
-      <b-carousel-slide :img-src="require('@/assets/Slider01.jpg')" fluid> 
+      <b-carousel-slide caption="Servicio de Corte con Plasma en Mesa CNC" text="Manejamos altos estándares de calidad."
+        :img-src="require('@/assets/Slider04.jpg')" fluid>
       </b-carousel-slide>
-      <b-carousel-slide :img-src="require('@/assets/Slider02.jpg')" fluid>
+      <b-carousel-slide caption="Servicio de Corte con Plasma en Mesa CNC" text="Manejamos altos estándares de calidad."
+        :img-src="require('@/assets/estructura_mt.jpg')" fluid>
       </b-carousel-slide>
-      <b-carousel-slide :img-src="require('@/assets/Slider03.jpg')" fluid>
+      <b-carousel-slide caption="Fabricación de perfiles y estructuras acorde a sus necesidades."
+        text="Cumplimos con sus requisitos." :img-src="require('@/assets/perfiles.jpg')" fluid>
       </b-carousel-slide>
-      <b-carousel-slide :img-src="require('@/assets/Slider04.jpg')" fluid>
-      </b-carousel-slide>
-      <b-carousel-slide :img-src="require('@/assets/Slider05.jpg')" fluid>
-      </b-carousel-slide>
-      <b-carousel-slide :img-src="require('@/assets/Slider06.jpg')" fluid>
-      </b-carousel-slide>
-      <b-carousel-slide
-        caption="Servicio de Punzonado"
-        text="Satisfacemos sus necesidades"
-        :img-src="require('@/assets/Slider07.jpg')"
-      >
+      <b-carousel-slide caption="Servicio de Corte con Plasma en Mesa CNC" text="Manejamos altos estándares de calidad."
+        :img-src="require('@/assets/mesacnc.jpg')">
       </b-carousel-slide>
     </b-carousel>
   </div>
@@ -42,13 +27,11 @@ export default {
 </script>
 <style>
 #carousel {
-  border: solid #A6323B 3px; 
   border-radius: 5px;
   height: auto;
-  width: 80%;
+  width: 70%;
   margin-bottom: 10px;
   margin-left: auto;
   margin-right: auto;
-  }
-
+}
 </style>
